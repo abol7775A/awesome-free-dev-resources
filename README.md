@@ -47,3 +47,17 @@ This project helps beginners discover free and useful programming resources in o
 
 Make programming education more accessible to everyone.
 
+## 🌟 Best Practices for New Developers
+
+- Practice coding every day.
+- Learn one programming language at a time.
+- Build small projects to improve your skills.
+- Ask questions and learn from other developers.
+- Never stop learning!
+
+## 🚀 Keep Learning
+
+Your programming journey starts with one line of code.
+
+Happy Coding! 💻
+

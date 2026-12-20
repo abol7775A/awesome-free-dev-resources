@@ -30,3 +30,20 @@ Feel free to suggest useful free resources.
 
 If you find this project useful, consider giving it a star!
 
+
+## 📚 How to Use This Repository
+
+1. Choose a programming language you want to learn.
+2. Open one of the free learning websites listed above.
+3. Follow the beginner lessons.
+4. Practice by building small projects.
+5. Share your progress with the developer community.
+
+## 💡 Why This Repository Exists
+
+This project helps beginners discover free and useful programming resources in one place.
+
+## 🌍 Our Goal
+
+Make programming education more accessible to everyone.
+
